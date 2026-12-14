@@ -1,8 +1,8 @@
 {
-    "version":  "1.0.14",
-    "versionWin":  "1.0.14",
-    "win":  "https://github.com/ioconsultingarg/io-doctor-clients/releases/download/v1.0.14/IO-Doctor-Setup-1.0.14.exe",
-    "sha256Win":  "a944c6e706706ad3b473e6824fa4b8f4ca17485f55923372658f77e90423becc",
+    "version":  "1.0.15",
+    "versionWin":  "1.0.15",
+    "win":  "https://github.com/ioconsultingarg/io-doctor-clients/releases/download/v1.0.15/IO-Doctor-Setup-1.0.15.exe",
+    "sha256Win":  "d857d13b2795efb7a4aae887920232b3ae828ce4a7f3f32956f8fa608bfff249",
     "versionMac":  "",
     "mac":  ""
 }
